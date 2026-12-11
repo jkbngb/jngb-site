@@ -1,5 +1,5 @@
 ---
-title: "The Lord of the Codes: Giving 1.65 Million German Companies an Industry Code"
+title: "The Lord of the Codes: Assigning 1.65 Million German Companies an Industry Code"
 summary: "Germany counts everything and files it under a number. The one number it will not show you is what each of its companies actually does: the industry code exists, per company, and is confidential by law. All it publishes is a line of free text per company, describing its purpose in whatever words the notary chose.<br><br>So we trained a small German BERT on Austrian companies, which do come with official codes, taught it notary German with just under 10,000 examples labelled by larger models, and let it read the whole register on a two-core rented server. <strong>On 4,000 random companies it agrees with an independent examiner 82.4 per cent of the time, for a little over &euro;100 all in.</strong><br><br>A quest in the Tolkien sense, through German bureaucracy. The catch, stated up front: the examiner is a language model too. This is AI marking AI, and no human checked a single answer."
 date: "December 2026"
 published: 2026-12-10
