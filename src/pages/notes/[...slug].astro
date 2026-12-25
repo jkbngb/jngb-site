@@ -18,6 +18,11 @@ const { Content } = await note.render();
   title={`${note.data.title} - Jakob Neugebauer`}
   description={note.data.summary}
   activePage="notes"
+  article={{
+    headline: note.data.title,
+    published: new Date(note.data.published ?? note.data.date),
+    tags: note.data.tags,
+  }}
 >
   <article>
     <div class="note-back note-back-top">

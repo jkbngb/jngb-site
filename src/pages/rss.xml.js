@@ -15,7 +15,7 @@ export async function GET(context) {
     );
 
   return rss({
-    title: 'Jakob Neugebauer — Technical Notes',
+    title: 'Jakob Neugebauer: Technical Notes',
     description:
       'Experiments, system design explorations, and technical observations from building AI systems.',
     site: context.site,
