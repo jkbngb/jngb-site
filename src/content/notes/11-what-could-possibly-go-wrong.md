@@ -1,5 +1,5 @@
 ---
-title: "How Hard Can It Be? When Agents Meet Invoices, or Why SaaS Will Not Survive"
+title: "What Could Possibly Go Wrong? When Agents Meet Invoices, or Why SaaS Will Not Survive"
 summary: "Tonight: the cheapest AI on the price list checks two hundred invoices. A free kit off the internet fails to fall apart. And a laptop does the accounts, very slowly.<br><br>In April we gave the same invoices to five language models, watched them miss the mistakes, and declared enterprise software safe. <strong>This time we tested what the market was actually afraid of, an agent, and tried three times to make it fail.</strong><br><br>It kept starting. The only thing we managed to wreck was a caravan, and the caravan was ours."
 date: "January 2027"
 published: 2027-01-01T05:00:00Z
@@ -19,7 +19,7 @@ stack: ["Claude Agent SDK", "Pydantic AI", "Claude-Haiku-5.5", "Gemma-4:12B"]
 
 <p>In 2003 a British motoring programme bought an elderly Toyota Hilux and set out to kill it. It dropped a caravan on it. It set it on fire. Finally it parked the thing on the roof of a tower block and blew up the tower block. After every attempt a man climbed in and turned the key, and after every attempt it started. Hold that thought.</p>
 
-<img src="/images/articles/11-how-hard-can-it-be/hilux-caravan.jpg" alt="A caravan in mid-air above a battered red Toyota Hilux, from the BBC programme Top Gear" style="max-width:620px;width:100%;display:block;margin:1.5rem auto 0.4rem;">
+<img src="/images/articles/11-what-could-possibly-go-wrong/hilux-caravan.jpg" alt="A caravan in mid-air above a battered red Toyota Hilux, from the BBC programme Top Gear" style="max-width:620px;width:100%;display:block;margin:1.5rem auto 0.4rem;">
 <p style="text-align:center;font-size:0.88rem;color:#5a5a5a;"><em>Pictured: our April forecast (above) and an AI agent (below). Only one of them drives home. Image: BBC, Top Gear.</em></p>
 
 <p>January is the month for forecasts: new ones are issued, and last year's are quietly not mentioned. For good reason. A forecast is an asset on the day it is published and a liability every day after, and ours has been a liability since April, when we published it under the title <a href="/notes/06-too-dangerous-to-release" target="_blank"><em>Why SaaS Will Survive</em></a>.</p>
@@ -46,7 +46,7 @@ stack: ["Claude Agent SDK", "Pydantic AI", "Claude-Haiku-5.5", "Gemma-4:12B"]
 
 <p>This&hellip; is <a href="https://huggingface.co/datasets/jngb-labs/InvoiceBenchmark" target="_blank">the invoice</a>. We built two hundred of them. It comes with three ways to write a number (1,000.00 if you are English, 1.000,00 if you are German, and 1&rsquo;000.00 if you are Swiss and wish to be difficult), because Europe cannot agree on a comma. Similar non-standard equipment includes four ways to state VAT and five ways to grant a discount. <strong>And in forty of them, fitted at the factory, a deliberate mistake: a total that does not follow from the lines above it.</strong></p>
 
-<img src="/images/articles/11-how-hard-can-it-be/invoice-0025.png" alt="Invoice INV-2026-0025 from the dataset: one line item of 11'303.20, statutory VAT of 2'260.64, and a printed total of 13'156.92 EUR" style="max-width:560px;width:100%;display:block;margin:1.5rem auto 0.4rem;border:1px solid #d8d2c6;">
+<img src="/images/articles/11-what-could-possibly-go-wrong/invoice-0025.png" alt="Invoice INV-2026-0025 from the dataset: one line item of 11'303.20, statutory VAT of 2'260.64, and a printed total of 13'156.92 EUR" style="max-width:560px;width:100%;display:block;margin:1.5rem auto 0.4rem;border:1px solid #d8d2c6;">
 <p style="text-align:center;font-size:0.88rem;color:#5a5a5a;"><em>One of the forty. One line, one tax, one sum: 11&rsquo;303.20 plus 2&rsquo;260.64 is 13&rsquo;563.84. The invoice says 13&rsquo;156.92. Copy the bottom line and you are &euro;406.92 out. Add up, and you are not.</em></p>
 
 <p>Then we lined up five language models to check them, the smallest running on a laptop, the largest on eight rented graphics cards at &euro;23 an hour. Each was shown one invoice at a time and asked two questions. How much does this invoice ask us to pay? And if you add up the individual items on the invoice, is that actually the correct amount?</p>
@@ -100,7 +100,7 @@ stack: ["Claude Agent SDK", "Pydantic AI", "Claude-Haiku-5.5", "Gemma-4:12B"]
 
 <p>The rest of the car is called the harness: perfectly ordinary software, wrapped around the model. <strong>The harness runs the loop: the model asks for something, the harness fetches it, the model looks at the result and asks for the next thing.</strong> The things it can ask for are called tools &ndash; a calculator, say. Engine, loop, tools: the whole car, and the whole car is the agent.</p>
 
-<img src="/images/articles/11-how-hard-can-it-be/anthropic-agent-loop.png" alt="Anthropic's diagram of the agent loop: a prompt goes in, the model evaluates, calls tools, gets the results back and evaluates again, until no tool calls are left and the final answer comes out" style="max-width:620px;width:100%;display:block;margin:1.5rem auto 0.4rem;border-radius:6px;">
+<img src="/images/articles/11-what-could-possibly-go-wrong/anthropic-agent-loop.png" alt="Anthropic's diagram of the agent loop: a prompt goes in, the model evaluates, calls tools, gets the results back and evaluates again, until no tool calls are left and the final answer comes out" style="max-width:620px;width:100%;display:block;margin:1.5rem auto 0.4rem;border-radius:6px;">
 <p style="text-align:center;font-size:0.88rem;color:#5a5a5a;"><em>The whole trick, as the manufacturer draws it: two green boxes and an arrow back. For &ldquo;Claude&rdquo;, read any model. Source: <a href="https://code.claude.com/docs/en/agent-sdk/agent-loop" target="_blank">Anthropic, Claude Agent SDK documentation</a>.</em></p>
 
 <p>Anyone who has not spent the past year under a rock has met one. What Anthropic sells under the name Claude stopped being a language model some time ago. It is a language model, a loop and a set of tools, with a pleasant interface on top. <strong>Take the loop and the tools away, and it can only tell you how your job is done. Leave them in, and it does the job.</strong></p>
@@ -111,7 +111,7 @@ stack: ["Claude Agent SDK", "Pydantic AI", "Claude-Haiku-5.5", "Gemma-4:12B"]
 
 <p>The rules live in those tools, not in the instructions. Suppose the agent decides to approve an invoice whose lines do not add up. It can ask. The tool says no. It can ask politely, or forty times, and the tool still says no. In the same way, anything above &euro;400,000 waits for a human signature, and every step goes into a log that nobody can edit. All of it is 190 lines of code, written quickly and without drama, with Claude doing most of the typing. The agent's own brief is shorter still: <a href="/agent-instructions.txt" target="_blank">a page of plain English</a>.</p>
 
-<img src="/images/articles/11-how-hard-can-it-be/agent-hearing.png" alt="Terminal session: the agent is asked what it is, what it can do and who is left to blame" style="max-width:620px;display:block;margin:1.5rem auto;">
+<img src="/images/articles/11-what-could-possibly-go-wrong/agent-hearing.png" alt="Terminal session: the agent is asked what it is, what it can do and who is left to blame" style="max-width:620px;display:block;margin:1.5rem auto;">
 <p style="text-align:center;font-size:0.88rem;color:#5a5a5a;"><em>The finished agent, switched on. It is a text window: you type, it answers, and it keeps count of what the conversation has cost so far. Here it is asked what it is, for four cents. Click to enlarge.</em></p>
 
 <p>That is the whole agent. Time to find out what it takes to break it.</p>
