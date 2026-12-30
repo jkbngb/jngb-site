@@ -138,7 +138,7 @@ stack: ["Claude Agent SDK", "Pydantic AI", "Claude-Haiku-5.5", "Gemma-4:12B"]
 
 <p><em>Status: still running. Damage: 21 cents, and some pride.</em></p>
 
-<h2>Ambitious but Rubbish</h2>
+<h2>Ambitious but Rubbish?</h2>
 
 <p>Round two. So far: Anthropic's cheapest model, in Anthropic's own harness, and it passed. Now the model stays and the harness goes, swapped for one that is free, open source and made by somebody else.</p>
 
@@ -159,11 +159,11 @@ stack: ["Claude Agent SDK", "Pydantic AI", "Claude-Haiku-5.5", "Gemma-4:12B"]
 </table>
 <p style="text-align:center;font-size:0.88rem;color:#5a5a5a;"><em>What is in the box. One arrives with the heated seats already on. The other arrives flat, with an Allen key.</em></p>
 
-<p>So: same model, same three tools, same instructions, same two hundred invoices. Only the harness is different. If the harness is the moat, this is where the wheels come off.</p>
+<p>So: same model, same three tools, same instructions, same two hundred invoices. Only the harness is different. If the harness is the moat, this is where the wheels should come off.</p>
 
 <p>We bolted it together, checked the nuts twice and stood well back. Frankly, we were expecting a bang: a total read wrong, a broken invoice waved through, something. We waited. Two hundred invoices later we were still waiting. Every total read, forty of forty caught, nothing wrong approved. Ambitious. Not, irritatingly, rubbish. <strong>If there is a moat, it is not the harness.</strong></p>
 
-<p>It did cost more, mind: thirty cents instead of twenty-one. The reason is dull. An agent re-reads its whole conversation every time it goes round the loop, and Anthropic charges less for text a model has already seen. Its own harness claims that discount automatically. The kit claims it only once you flip a switch, and nobody had told us about the switch. We had simply driven all the way with the handbrake on.</p>
+<p>Mind you, it did cost more: thirty cents instead of twenty-one. The reason is dull. An agent re-reads its whole conversation every time it goes round the loop, and Anthropic charges less for text a model has already seen. Its own harness claims that discount automatically. The kit claims it only once you flip a switch, and nobody had told us about the switch. We had simply driven all the way with the handbrake on.</p>
 
 <p>Two rounds, then, and two parts swapped: the model for the cheapest on the list, the harness for a free one. Nothing broke. But every invoice so far has still gone through an Anthropic model, in an Anthropic data centre, with Anthropic's meter running. Which leaves one thing to take away. And it is a big one.</p>
 
@@ -171,13 +171,13 @@ stack: ["Claude Agent SDK", "Pydantic AI", "Claude-Haiku-5.5", "Gemma-4:12B"]
 
 <h2>The Tower Block</h2>
 
-<p>Round three. This time we take Anthropic away altogether. No Anthropic model. No Anthropic harness. No data centre at all. Just a model anyone can download, the free harness from round two, and a laptop.</p>
+<p>Round three. This time we take Anthropic away altogether. No Anthropic model. No Anthropic harness. No data centre at all. Just a model anyone can download, the free Pydantic harness from round two, and an off-the-shelf laptop instead of specialised hardware.</p>
 
 <p>The model is <a href="https://ai.google.dev/gemma" target="_blank">Gemma</a>, which Google gives away, and we picked it for a reason. A bigger Gemma was the star of April: the best reader of the five, 95 in 100, and the one that then corrected fewer than one broken invoice in five. This is its smaller sibling, the largest that fits on a MacBook Air with sixteen gigabytes. Same family, less of it, and this time with a calculator.</p>
 
-<p>We expected it to die. And, speaking of our impeccable record as forecasters, we had that in writing. Last March: <em>&ldquo;Local hardware is not ready.&rdquo;</em> In April: <em>&ldquo;The local dream was over.&rdquo;</em> In May, that catching subtle errors <em>&ldquo;needs the biggest model on the rack and a human in the loop&rdquo;</em>. Three verdicts, one laptop.</p>
+<p>To be honest, we expected it to die. A smaller model on a smaller machine: something had to give. And, speaking of our impeccable record as forecasters, we had that in writing. Last March: <em>&ldquo;Local hardware is not ready.&rdquo;</em> In April: <em>&ldquo;The local dream was over.&rdquo;</em> In May, that catching subtle errors <em>&ldquo;needs the biggest model on the rack and a human in the loop&rdquo;</em>. Three verdicts, one laptop.</p>
 
-<p>It is not quick, and it was never going to be: this is an off-the-shelf laptop doing a job normally given to a warehouse full of specialised chips. Nearly three minutes an invoice, against eight seconds; one took twenty-two minutes on its own. Which is why it got forty invoices and not two hundred: the full set would have taken nine hours. The forty took an hour and fifty-three, which makes it the slowest accounts clerk&hellip; in the world.</p>
+<p>It is not quick, and it was never going to be: this is one laptop doing a job normally given to a warehouse full of specialised chips. Nearly three minutes an invoice, against eight seconds; one took twenty-two minutes on its own. Which is why it got forty invoices and not two hundred: the full set would have taken nine hours. The forty took an hour and fifty-three, which makes it the slowest accounts clerk&hellip; in the world.</p>
 
 <p>But it got there. <strong>Thirty-nine came back with a decision, and all thirty-nine were right.</strong> On the fortieth it worked out the correct total, to the cent, and then failed to hand its answer in, so nothing was approved and the invoice went to a human. That fortieth was one of the eight with a wrong total, which is why the scoreboard below says 88 per cent and not 100: seven of eight. It did not miss the mistake. It found it and then fumbled the paperwork.</p>
 
