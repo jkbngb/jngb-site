@@ -1,0 +1,106 @@
+name: Release a held note
+
+# Publishes a note that waits on its own branch: merges the branch into main,
+# builds the site, deploys it, and pushes main only after the deploy worked.
+# Runs at the set time and again later, in case a scheduled run is late or
+# fails; once the branch is merged, every further run does nothing.
+
+on:
+  schedule:
+    - cron: '0,10,20,40 5 1 1 *'
+    - cron: '0 6,7,8,10,12,16 1 1 *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Build only: no deploy, no push'
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release-note
+  cancel-in-progress: false
+
+env:
+  BRANCH: note-11
+  NOT_BEFORE: '2027-01-01T05:00:00Z'
+  PAGE: notes/11-aged-like-milk
+  SITE_URL: https://www.jngb.online
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Decide whether there is anything to release
+        id: gate
+        env:
+          EVENT: ${{ github.event_name }}
+          DRY_INPUT: ${{ inputs.dry_run }}
+        run: |
+          go=true; dry=false
+          if ! git ls-remote --exit-code --heads origin "$BRANCH" >/dev/null; then
+            echo "Branch $BRANCH does not exist: nothing to release."; go=false
+          else
+            git fetch origin "$BRANCH"
+            if git merge-base --is-ancestor "origin/$BRANCH" HEAD; then
+              echo "Branch $BRANCH is already in main: nothing to release."; go=false
+            fi
+          fi
+          if [ "$EVENT" = "schedule" ]; then
+            if [ "$(date -u +%s)" -lt "$(date -u -d "$NOT_BEFORE" +%s)" ]; then
+              echo "Too early: not before $NOT_BEFORE."; go=false
+            fi
+          elif [ "$DRY_INPUT" != "false" ]; then
+            dry=true
+          fi
+          echo "go=$go" >> "$GITHUB_OUTPUT"; echo "dry=$dry" >> "$GITHUB_OUTPUT"
+
+      - name: Merge the held branch
+        if: steps.gate.outputs.go == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git merge --no-ff -m "Release $BRANCH" "origin/$BRANCH"
+
+      - uses: actions/setup-node@v4
+        if: steps.gate.outputs.go == 'true'
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Build
+        if: steps.gate.outputs.go == 'true'
+        run: |
+          npm ci
+          npm run build
+          test -f "dist/$PAGE/index.html"
+
+      - name: Deploy
+        if: steps.gate.outputs.go == 'true' && steps.gate.outputs.dry == 'false'
+        uses: Azure/static-web-apps-deploy@v1
+        with:
+          azure_static_web_apps_api_token: ${{ secrets.SWA_DEPLOY_TOKEN }}
+          action: upload
+          app_location: dist
+          skip_app_build: true
+          skip_api_build: true
+
+      - name: Push main
+        if: steps.gate.outputs.go == 'true' && steps.gate.outputs.dry == 'false'
+        run: git push origin HEAD:main
+
+      - name: Check the page is live
+        if: steps.gate.outputs.go == 'true' && steps.gate.outputs.dry == 'false'
+        run: |
+          for i in $(seq 1 30); do
+            code=$(curl -s -o /dev/null -L -w '%{http_code}' "$SITE_URL/$PAGE")
+            [ "$code" = "200" ] && echo "Live." && exit 0
+            sleep 10
+          done
+          echo "Page did not answer 200 (last: $code)"; exit 1
