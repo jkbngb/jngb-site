@@ -163,7 +163,7 @@ stack: ["Claude Agent SDK", "Pydantic AI", "Claude-Haiku-5.5", "Gemma-4:12B"]
 
 <p>We bolted it together, checked the nuts twice and stood well back. Frankly, we were expecting a bang: a total read wrong, a broken invoice waved through, something. We waited. Two hundred invoices later we were still waiting. Every total read, forty of forty caught, nothing wrong approved. Ambitious. Not, irritatingly, rubbish. <strong>If there is a moat, it is not the harness.</strong></p>
 
-<p>Mind you, it did cost more: thirty cents instead of twenty-one. The reason is dull. An agent re-reads its whole conversation every time it goes round the loop, and Anthropic charges less for text a model has already seen. Its own harness claims that discount automatically. The kit claims it only once you flip a switch, and nobody had told us about the switch. We had simply driven all the way with the handbrake on.</p>
+<p>It did cost more, mind: thirty cents instead of twenty-one. The reason is dull. An agent re-reads its whole conversation every time it goes round the loop, and Anthropic charges less for text a model has already seen. Its own harness claims that discount automatically. The kit claims it only once you flip a switch, and nobody had told us about the switch. We had simply driven all the way with the handbrake on.</p>
 
 <p>Two rounds, then, and two parts swapped: the model for the cheapest on the list, the harness for a free one. Nothing broke. But every invoice so far has still gone through an Anthropic model, in an Anthropic data centre, with Anthropic's meter running. Which leaves one thing to take away. And it is a big one.</p>
 
