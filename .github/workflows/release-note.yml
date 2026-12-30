@@ -26,7 +26,7 @@ concurrency:
 env:
   BRANCH: note-11
   NOT_BEFORE: '2027-01-01T05:00:00Z'
-  PAGE: notes/11-how-hard-can-it-be
+  PAGE: notes/11-what-could-possibly-go-wrong
   SITE_URL: https://www.jngb.online
 
 jobs:
