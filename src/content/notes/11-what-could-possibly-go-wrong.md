@@ -30,7 +30,7 @@ stack: ["Claude Agent SDK", "Pydantic AI", "Claude-Haiku-5.5", "Gemma-4:12B"]
 
 <p>Contrarian takes are a pleasure to write: everybody else is wrong, and one gets to explain why. The flaw in the genre is that the crowd is right more often than is comfortable. Not to put ourselves in the same bracket as Nobel laureates, but in 1998 one of them gave the internet <a href="https://www.snopes.com/fact-check/paul-krugman-internets-effect-economy/" target="_blank">the economic future of the fax machine</a>.</p>
 
-<p>Our own flaw was more obvious, and hence more embarrassing. The market had never been afraid of a language model answering one question. <strong>It was afraid of an agent.</strong> And an agent is the one thing we had not tested.</p>
+<p>Our own flaw was more obvious, and hence more embarrassing. The market had never been afraid of a language model answering one question. <strong>It was afraid of agents.</strong> And an agent is the one thing we had not tested.</p>
 
 <p>So this time we gave the same two hundred invoices to an agent. And then, in the spirit of the programme, we tried to kill the agent. Three times. The programme only threw things at its truck. We went one further and swapped the parts. An agent has three: a model, the software around it, and the data centre it runs in. In each round one of them is replaced by something cheaper: first the model, then the software, finally the data centre.</p>
 
