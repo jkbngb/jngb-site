@@ -226,11 +226,13 @@ stack: ["Claude Agent SDK", "Pydantic AI", "Claude-Haiku-5.5", "Gemma-4:12B"]
 
 <h2>So What?</h2>
 
-<p>The rating, then. Enterprise software for checking invoices, initiated in April at Buy: downgraded. Readers who bought in April are up 23 per cent and are invited to remember who told them. Readers minded to sell now should note that we are downgrading after a rally, and consider our record. This forecast, too, comes with a best-before date.</p>
+<p><strong>Do we still need the software? Not for the checking.</strong> The part of a &euro;300 seat that reads an invoice, does the sums and says yes or no has just been done for a tenth of a cent, with parts anyone can download. That is two hundred invoices of our own making and one narrow job, so it proves less than it sounds. But a vendor whose product is the checking is now selling something a laptop does for the price of the electricity.</p>
 
-<p>One sentence of April's survives. The licence, we wrote, buys <em>&ldquo;someone to call at 11pm on the last day of the month&rdquo;</em>. That someone is still worth paying for. They may even get the pay rise. Whether the software is worth &euro;300 a seat is another matter.</p>
+<p><strong>What is left to sell is the part the agent needed and could not replace: the record and the rules.</strong> Not once in three rounds did we trust the model. We trusted the tool that refused a broken invoice, the limit that sent large amounts to a human, and the log nobody can edit. In a company those are the ledger everyone agrees is the real one, the connection to the bank, and the trail an auditor will accept. It is the dullest page in the brochure, and it is the page that survives. It will be harder to charge for by the seat, though, once the seats are empty.</p>
 
-<p>As for turning all those offices into data centres: on present evidence the accounts department fits on a laptop. The office can stay an office. It just needs fewer chairs.</p>
+<p><strong>And the humans will be paid for answering for it, not for doing it.</strong> In April we wrote that the licence buys <em>&ldquo;someone to call at 11pm on the last day of the month&rdquo;</em>. That has not aged well either. An agent will pick up at 11pm, and at 3am, and it will not sigh. What it cannot do is be responsible. It can find the mistake in seconds; it cannot be the one who decided what correct was, and nobody can ask it to sign. Somebody still has to put a name under the month's numbers, and that somebody may finally get the pay rise.</p>
+
+<p>So, will SaaS survive? The clerk will not, the ledger will, and the signature costs extra. The office can stay an office. It just needs fewer chairs, and one of them needs a name on it.</p>
 
 <p>And on that bombshell, goodnight.</p>
 
