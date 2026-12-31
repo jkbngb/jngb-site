@@ -216,7 +216,7 @@ stack: ["Claude Agent SDK", "Pydantic AI", "Claude-Haiku-5.5", "Gemma-4:12B"]
 
 <h2>What This Suggests</h2>
 
-<p><strong>The model was never the missing part. The tools were.</strong> In April the best of five language models corrected fewer than half of the broken invoices. This time the cheapest model on the price list, given a calculator and a loop, caught all forty. The model did not get cleverer in between. It was allowed to look things up and do its sums properly. Anyone who judges AI by asking a model one question, as we did, is testing an engine without a car and concluding that it cannot drive.</p>
+<p><strong>The model was never the problem. The missing tools were.</strong> In April the best of five language models corrected fewer than half of the broken invoices. This time the cheapest model on the price list, given a calculator and a loop, caught all forty. The model did not get cleverer in between. It was allowed to look things up and do its sums properly. Anyone who judges AI by asking a model one question, as we did, is testing an engine without a car and concluding that it cannot drive.</p>
 
 <p><strong>Neither the model nor the harness is a moat.</strong> We started with the cheapest model, then changed the harness for somebody else's, then changed the model for a free one and the data centre for a laptop. The verdicts barely moved; only the speed and the bill did. Whatever a company charges for either part, somebody else gives a version away, and the free version gets the invoices right. That is good news for buyers, and a problem for anyone who sells the part.</p>
 
