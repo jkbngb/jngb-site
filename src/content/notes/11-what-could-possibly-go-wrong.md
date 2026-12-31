@@ -226,13 +226,11 @@ stack: ["Claude Agent SDK", "Pydantic AI", "Claude-Haiku-5.5", "Gemma-4:12B"]
 
 <h2>So What?</h2>
 
-<p>We set out to kill an agent the way the programme set out to kill a pickup. We gave it two hundred invoices with mistakes hidden in forty of them, and then took its parts away one at a time: the model, swapped for the cheapest; the maker's own software, swapped for a free kit; finally the data centre, swapped for a laptop. What was left at the end cost nothing to download. It still would not approve a wrong amount.</p>
+<p>We tried to kill it three times. We took away the expensive model. It carried on. We took away the maker's own software. It carried on. We took away the data centre and left it a laptop, and it carried on, slowly, like a man doing his tax return. Not one wrong amount approved, in any round.</p>
 
-<p>We only asked it to check the sums. But nothing in the kit stops at checking. <strong>The same loop, given a few more tools, could presumably receive the invoice, match it to the order, book it and pay it: the whole job, for a fraction of a cent.</strong> So is the &euro;300 seat still needed? Not for doing the work. What survives of the software is the dull part underneath: the record everyone agrees is the real one, and rules a model cannot talk its way round. Ours were a few lines of code that said no.</p>
+<p>Now the uncomfortable bit. We only asked it to check the sums, and nothing in the kit stops there. <strong>Give the same agent a few more tools and it could presumably receive the invoice, book it and pay it: the whole job, for a fraction of a cent.</strong> The &euro;300 seat is no longer buying work. It is buying the ledger and the rules, the dull part a model cannot talk its way round.</p>
 
-<p>And the people? In April we wrote that the licence buys <em>&ldquo;someone to call at 11pm on the last day of the month&rdquo;</em>. An agent will pick up at 11pm, and it will not sigh. <strong>What an agent cannot take is responsibility.</strong> It caught the flaw in our own answer key, but it could not decide which answer was right, and it cannot sign for the month's numbers or be held to them. That stays with a human, and it is what the human will be paid for.</p>
-
-<p>The office can stay an office. It just needs fewer chairs, and one of them needs a name on it.</p>
+<p>Which leaves the people. Not for picking up the phone at 11pm on the last day of the month, as we wrote in April; an agent does that too, and does not sigh. <strong>The one thing an agent cannot take off you is responsibility.</strong> It cannot sign. It cannot be blamed. Somebody has to be, and that somebody has a name, a chair and, at last, a case for the pay rise.</p>
 
 <p>And on that bombshell, goodnight.</p>
 
