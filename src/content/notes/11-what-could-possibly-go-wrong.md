@@ -228,7 +228,7 @@ stack: ["Claude Agent SDK", "Pydantic AI", "Claude-Haiku-5.5", "Gemma-4:12B"]
 
 <p>We tried to kill it three times. We took away the expensive model. It carried on. We took away the maker's own software. It carried on. We even took away the data centre and left it only a laptop. It still carried on: noticeably slower, at three minutes an invoice, but then it does not go home at five, or on holiday. Not one wrong amount approved, in any round.</p>
 
-<p>Now the uncomfortable bit. We only asked it to check the sums, and nothing in the kit stops there. <strong>But give the same agent a few more tools and we have no doubt that it could receive the invoice, book it and pay it too: the whole job, and not for very much.</strong> So what does a &euro;300 seat still buy? Rules that somebody else has already worked out, and the freedom to get on with your own business instead of building software that you then have to maintain.</p>
+<p>Now the uncomfortable bit. We only asked it to check the sums, and nothing in the kit stops there. <strong>But give the same agent a few more tools and we have no doubt that it could receive the invoice, book it and pay it too: the whole job, and for not very much.</strong> So what does a &euro;300 seat still buy? Rules that somebody else has already worked out, and the freedom to get on with your own business instead of building software that you then have to maintain.</p>
 
 <p>Both are worth less now that software is quick and cheap to build. <strong>The software that survives is the kind that keeps the rules right when the law changes, and stands behind the numbers when they are wrong.</strong> It will struggle to charge for that by the seat once the seats are empty.</p>
 
