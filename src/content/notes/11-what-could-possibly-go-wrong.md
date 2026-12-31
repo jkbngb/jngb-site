@@ -112,7 +112,7 @@ stack: ["Claude Agent SDK", "Pydantic AI", "Claude-Haiku-5.5", "Gemma-4:12B"]
 <p>The rules live in those tools, not in the instructions. Suppose the agent decides to approve an invoice whose lines do not add up. It can ask. The tool says no. It can ask politely, or forty times, and the tool still says no. In the same way, anything above &euro;400,000 waits for a human signature, and every step goes into a log that nobody can edit. All of it is 190 lines of code, written quickly and without drama, with Claude doing most of the typing. The agent's own brief is shorter still: <a href="/agent-instructions.txt" target="_blank">a page of plain English</a>.</p>
 
 <img src="/images/articles/11-what-could-possibly-go-wrong/agent-hearing.png" alt="Terminal session: the agent is asked what it is, what it can do and who is left to blame" style="max-width:620px;display:block;margin:1.5rem auto;">
-<p style="text-align:center;font-size:0.88rem;color:#5a5a5a;"><em>The Claude Agent SDK in its natural habitat: the terminal. No buttons, no logo, no cup holders. This is what Claude Code looks like with the bodywork off: an engine, a seat and a taxi meter. You type, it answers, the meter runs.</em></p>
+<p style="text-align:center;font-size:0.88rem;color:#5a5a5a;"><em>The Claude Agent SDK in its natural habitat: the terminal. This is what Claude Code looks like with the bodywork off: an engine, a seat and a taxi meter. You type, it answers, the meter runs.</em></p>
 
 <p>That is the whole agent. Time to find out what it takes to break it.</p>
 
