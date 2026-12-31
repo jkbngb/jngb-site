@@ -165,7 +165,7 @@ stack: ["Claude Agent SDK", "Pydantic AI", "Claude-Haiku-5.5", "Gemma-4:12B"]
 
 <p>It did cost more, mind: thirty cents instead of twenty-one. The reason is dull. An agent re-reads its whole conversation every time it goes round the loop, and Anthropic charges less for text a model has already seen. Its own harness claims that discount automatically. The kit claims it only once you flip a switch, and nobody had told us about the switch. We had simply driven all the way with the handbrake on.</p>
 
-<p>Two rounds, then, and two parts swapped: the model for the cheapest on the list, the harness for a free one. Nothing broke. But every invoice so far has still gone through an Anthropic model, in an Anthropic data centre, with Anthropic's meter running. Which leaves one thing to take away. And it is a big one.</p>
+<p>Two rounds, then. In the first we gave the agent the cheapest model on the list. In the second we replaced Anthropic's harness with somebody else's. Nothing broke. But every invoice so far has still gone through an Anthropic model, in an Anthropic data centre, with Anthropic's meter running. Which leaves one thing to take away. And it is a big one.</p>
 
 <p><em>Status: still running. Damage: nine cents.</em></p>
 
