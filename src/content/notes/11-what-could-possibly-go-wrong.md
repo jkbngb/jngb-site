@@ -42,7 +42,7 @@ stack: ["Claude Agent SDK", "Pydantic AI", "Claude-Haiku-5.5", "Gemma-4:12B"]
 
 <p>Some say the invoice is the most boring document in the world. Some say it is the first office job that AI will take. And some say that AI can read one, and with it replace the entire accounts department. All we know is, a year ago the market believed all three.</p>
 
-<p>Enter the SaaSpocalypse, as a trader at Jefferies christened it. A quarter of an industry had just been wiped out on the strength of a claim, and nobody seemed to have checked the claim. So we did. The claim was that a language model can do the invoice. Testing it takes invoices whose right answer is known in advance, and nobody hands those out. So we built our own. Which brings us to this.</p>
+<p>Enter the SaaSpocalypse, as a trader at Jefferies christened it. A quarter of an industry had just been wiped out on the strength of a claim, yet nobody seemed to have checked it. So we did. The claim was that a language model can do the invoice. Testing it takes invoices whose right answer is known in advance, and nobody hands those out. So we built our own. Which brings us to this.</p>
 
 <p>This&hellip; is <a href="https://huggingface.co/datasets/jngb-labs/InvoiceBenchmark" target="_blank">the invoice</a>. We built two hundred of them. It comes with three ways to write a number (1,000.00 if you are English, 1.000,00 if you are German, and 1&rsquo;000.00 if you are Swiss and wish to be difficult), because Europe cannot agree on a comma. Similar non-standard equipment includes four ways to state VAT and five ways to grant a discount. <strong>And in forty of them, fitted at the factory, a deliberate mistake: a total that does not follow from the lines above it.</strong></p>
 
