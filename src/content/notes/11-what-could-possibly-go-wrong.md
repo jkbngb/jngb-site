@@ -10,7 +10,7 @@ stack: ["Claude Agent SDK", "Pydantic AI", "Claude-Haiku-5.5", "Gemma-4:12B"]
 
 <h2>Quick Brief</h2>
 <ul>
-<li><strong>Experiment:</strong> The two hundred invoices that <a href="/notes/06-too-dangerous-to-release" target="_blank">beat five language models in April</a>, handed to an AI agent. Then three attempts to make the agent fail by swapping its parts for cheaper ones: the cheapest model on sale, a free open-source harness, and finally a free model on a laptop.</li>
+<li><strong>Experiment:</strong> The two hundred invoices that <a href="/notes/06-too-dangerous-to-release" target="_blank">beat five language models in April</a>, handed to an AI agent. Then three attempts to make the agent fail by swapping its parts for cheaper ones: the cheapest model from one of the most advanced AI labs, a free open-source harness, and finally a free model on a laptop.</li>
 <li><strong>Why it matters:</strong> A year ago software shares fell by a quarter on the fear that AI agents would replace office software. In April we tested a language model, not an agent, and called the fear overdone.</li>
 <li><strong>Key finding:</strong> The agent passed every time. The cheapest model spotted all 40 wrong totals for $0.21, a free harness did the same, and a free model on a laptop got 39 of 40 invoices right. Neither the model nor the harness is a moat. What broke was our own answer key.</li>
 </ul>
