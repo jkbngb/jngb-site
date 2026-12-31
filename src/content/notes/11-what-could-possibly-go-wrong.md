@@ -32,7 +32,7 @@ stack: ["Claude Agent SDK", "Pydantic AI", "Claude-Haiku-5.5", "Gemma-4:12B"]
 
 <p>Our own flaw was more obvious, and hence more embarrassing. The market had never been afraid of a language model answering one question. <strong>It was afraid of agents.</strong> And an agent is the one thing we had not tested.</p>
 
-<p>So this time we gave the same two hundred invoices to an agent. And then, in the spirit of the programme, we tried to kill the agent. Three times. The programme only threw things at its truck. We went one further and swapped the parts. An agent has three: a model, the software around it, and the data centre it runs in. In each round one of them is replaced by something cheaper: first the model, then the software, finally the data centre.</p>
+<p>So this time we gave the same two hundred invoices to an agent. And then, in the spirit of the programme, we tried to kill the agent. Three times. The programme only threw things at its truck. We went one further and swapped the parts. An agent has three: a language model, the software around it, and the data centre it runs in. In each round one of them is replaced by something cheaper: first the model, then the software, finally the data centre.</p>
 
 <p>How hard can it be?</p>
 
