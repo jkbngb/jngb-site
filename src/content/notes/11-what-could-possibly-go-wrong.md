@@ -1,6 +1,6 @@
 ---
 title: "What Could Possibly Go Wrong? When Agents Meet Invoices, or Why SaaS Will Not Survive"
-summary: "Tonight: the cheapest AI on the price list checks two hundred invoices. A free kit off the internet fails to fall apart. And a laptop does the accounts, very slowly.<br><br>In April we gave the same invoices to five language models, watched them miss the mistakes, and declared enterprise software safe. <strong>This time we tested what the market was actually afraid of, an agent, and tried three times to make it fail.</strong><br><br>It kept starting. The only thing we managed to wreck was a caravan, and the caravan was ours."
+summary: "Tonight: the cheapest model on the price list checks two hundred invoices. A free kit off the internet refuses to fall apart. And a laptop spends twenty-two minutes on a single invoice.<br><br>In April we gave the same invoices to five language models, watched them miss the mistakes, and declared enterprise software safe. <strong>This time we tested what the market was actually afraid of, an agent, and tried three times to make it fail.</strong><br><br>It kept starting. The only thing we managed to wreck was a caravan, and the caravan was ours."
 date: "January 2027"
 published: 2027-01-01T05:00:00Z
 tags: ["agents", "claude-agent-sdk", "mcp", "invoices", "build-vs-buy"]
@@ -24,7 +24,7 @@ stack: ["Claude Agent SDK", "Pydantic AI", "Claude-Haiku-5.5", "Gemma-4:12B"]
 
 <p>January is the month for forecasts: new ones are issued, and last year's are quietly not mentioned. For good reason. A forecast is an asset on the day it is published and a liability every day after, and ours has been a liability since April, when we published it under the title <a href="/notes/06-too-dangerous-to-release" target="_blank"><em>Why SaaS Will Survive</em></a>.</p>
 
-<p>It was the year of the <a href="https://techcrunch.com/2026/03/01/saas-in-saas-out-heres-whats-driving-the-saaspocalypse/" target="_blank">SaaSpocalypse</a>. A year ago the market decided that AI agents would do the office work. Office software is sold per user, nobody buys a licence for a colleague who no longer exists, and software shares duly lost a quarter of their value in two months. The offices themselves, it was said, would make perfectly good data centres.</p>
+<p>It was the year of the <a href="https://techcrunch.com/2026/03/01/saas-in-saas-out-heres-whats-driving-the-saaspocalypse/" target="_blank">SaaSpocalypse</a>. A year ago the market decided that AI would do the office work. Office software is sold per user, nobody buys a licence for a colleague who no longer exists, and software shares duly lost a quarter of their value in two months. The offices themselves, it was said, would make perfectly good data centres.</p>
 
 <p>When everybody agrees, the fun is in disagreeing. So we disagreed. We handed five language models two hundred invoices, one at a time, asked whether the total at the bottom was right, watched them fail, and announced that enterprise software was safe.</p>
 
