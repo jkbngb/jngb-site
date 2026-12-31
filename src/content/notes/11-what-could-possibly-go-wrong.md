@@ -226,11 +226,11 @@ stack: ["Claude Agent SDK", "Pydantic AI", "Claude-Haiku-5.5", "Gemma-4:12B"]
 
 <h2>So What?</h2>
 
-<p>We tried to kill it three times. We took away the expensive model. It carried on. We took away the maker's own software. It carried on. We took away the data centre and left it a laptop, and it carried on, slowly, like a man doing his tax return. Not one wrong amount approved, in any round.</p>
+<p>We tried to kill it three times. We took away the expensive model. It carried on. We took away the maker's own software. It carried on. We took away the data centre and left it a laptop. It carried on, only slower. Not one wrong amount approved, in any round.</p>
 
 <p>Now the uncomfortable bit. We only asked it to check the sums, and nothing in the kit stops there. <strong>Give the same agent a few more tools and it could presumably receive the invoice, book it and pay it: the whole job, for a fraction of a cent.</strong> The &euro;300 seat is no longer buying work. It is buying the ledger and the rules, the dull part a model cannot talk its way round.</p>
 
-<p>Which leaves the people. Not for picking up the phone at 11pm on the last day of the month, as we wrote in April; an agent does that too, and does not sigh. <strong>The one thing an agent cannot take off you is responsibility.</strong> It cannot sign. It cannot be blamed. Somebody has to be, and that somebody has a name, a chair and, at last, a case for the pay rise.</p>
+<p>Which leaves the people. Not for picking up the phone at 11pm on the last day of the month, as we wrote in April; we have just watched an agent do that too, and it does not sigh. <strong>The one thing an agent cannot take off you is responsibility.</strong> It cannot sign. It cannot be blamed. Every company still needs someone who can be: a scapegoat with a name, a chair and, at last, a case for the pay rise.</p>
 
 <p>And on that bombshell, goodnight.</p>
 
