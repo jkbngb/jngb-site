@@ -226,7 +226,7 @@ stack: ["Claude Agent SDK", "Pydantic AI", "Claude-Haiku-5.5", "Gemma-4:12B"]
 
 <h2>So What?</h2>
 
-<p>We tried to kill the agent three times. We refused it the expensive model from the start and gave it the cheapest one. It did not blink. We took away the maker's own software. It carried on. We even took away the data centre and left it only a laptop. It still kept going: noticeably slower, at three minutes an invoice, but then it does not go home at five, or on holiday. Not one wrong amount approved, in any round.</p>
+<p>We tried to kill the agent three times. We refused it the expensive model from the start and gave it the cheapest one. It did not blink. We took away the maker's own software. It carried on. We even took away the data centre and left it only a laptop. It still kept going: noticeably slower, at three minutes an invoice, but then it does not go home at five, or on holiday, ever. Not one wrong amount approved, in any round.</p>
 
 <p>Now the uncomfortable bit. We only asked it to check the sums, and nothing in the kit stops there. <strong>But give the same agent a few more tools and we have no doubt that it could receive the invoice, book it and pay it too: the whole job, and for not very much.</strong> So what does a &euro;300 seat still buy? Rules that somebody else has already worked out, and the freedom to get on with your own business instead of building software that you then have to maintain.</p>
 
