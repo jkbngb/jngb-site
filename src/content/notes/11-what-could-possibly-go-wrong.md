@@ -232,7 +232,7 @@ stack: ["Claude Agent SDK", "Pydantic AI", "Claude-Haiku-5.5", "Gemma-4:12B"]
 
 <p>Both are worth less now that software is quick and cheap to build. <strong>The software that survives is the kind that keeps the rules right when the law changes, and stands behind the numbers when they are wrong.</strong> It will struggle to charge for that by the seat once the seats are empty.</p>
 
-<p>Which leaves the people. Not for picking up the phone at 11pm on the last day of the month, as we wrote in April; nothing stops an agent doing that too, and it will not sigh. <strong>The one thing an agent cannot take off you is responsibility.</strong> It cannot sign. It cannot be blamed. Every company still needs someone who can be: a scapegoat with a name, a chair and, at last, a case for the pay rise.</p>
+<p>Which leaves the people. Not for picking up the phone at 11pm on the last day of the month, as we wrote in April; nothing stops an agent doing that too, and it will not sigh. <strong>The one thing an agent cannot take off you is responsibility.</strong> It cannot sign. It cannot be blamed. Every company still needs someone who can be: a scapegoat with a name, a chair and a salary to match.</p>
 
 <p>And on that bombshell, goodnight.</p>
 
