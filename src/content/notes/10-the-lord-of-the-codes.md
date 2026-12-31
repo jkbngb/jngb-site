@@ -4,7 +4,7 @@ summary: "Germany counts everything and files it under a number. The one number 
 date: "December 2026"
 published: 2026-12-10
 tags: ["text-classification", "bert", "distillation", "handelsregister", "nace", "benchmark"]
-stack: ["gBERT-base:0.11B", "TF-IDF", "Claude Opus 5", "Claude Sonnet 5"]
+stack: ["gbert-nace-de:0.11B", "gBERT-base:0.11B", "TF-IDF", "Claude Opus 5", "Claude Sonnet 5"]
 ---
 
 <h2>Quick Brief</h2>
