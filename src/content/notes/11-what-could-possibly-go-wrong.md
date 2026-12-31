@@ -11,8 +11,8 @@ stack: ["Claude Agent SDK", "Pydantic AI", "Claude-Haiku-5.5", "Gemma-4:12B"]
 <h2>Quick Brief</h2>
 <ul>
 <li><strong>Experiment:</strong> The two hundred invoices that <a href="/notes/06-too-dangerous-to-release" target="_blank">beat five language models in April</a>, handed to an AI agent. Then three attempts to make the agent fail by swapping its parts for cheaper ones: the cheapest model from one of the most advanced AI labs, a free open-source harness, and finally a free model on a laptop.</li>
-<li><strong>Why it matters:</strong> An agent is a model with a harness around it, and AI companies charge for both. Anyone building an agent has to decide how much either one is worth paying for.</li>
-<li><strong>Key finding:</strong> Neither one decided the result. With the cheapest model, then a free harness from another maker, then a free model on a laptop, not one wrong amount was approved. Neither the model nor the harness is a moat.</li>
+<li><strong>Why it matters:</strong> An agent is a language model with a harness around it. Both now come in versions that cost little or nothing. The question is what the free ones get you.</li>
+<li><strong>Key finding:</strong> Enough to do the job. The cheapest model, a free harness and finally a free model on a laptop each checked the invoices without letting a wrong one through. Neither the model nor the harness is a moat.</li>
 </ul>
 
 <h2>Context</h2>
