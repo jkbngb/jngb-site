@@ -14,21 +14,15 @@ const notes = (await getCollection('notes'))
     (a, b) => new Date(b.data.published ?? b.data.date).valueOf() - new Date(a.data.published ?? a.data.date).valueOf()
   );
 
-// Compute per-year article numbers (earliest = #1)
-const byYear: Record<number, typeof notes> = {};
-for (const note of notes) {
-  const year = new Date(note.data.published ?? note.data.date).getFullYear();
-  (byYear[year] ??= []).push(note);
-}
+// Number the notes continuously across years (earliest = #1)
 const articleNumber = new Map<string, string>();
-for (const [year, yearNotes] of Object.entries(byYear)) {
-  const sorted = [...yearNotes].sort(
+[...notes]
+  .sort(
     (a, b) => new Date(a.data.published ?? a.data.date).valueOf() - new Date(b.data.published ?? b.data.date).valueOf()
-  );
-  sorted.forEach((note, i) => {
+  )
+  .forEach((note, i) => {
     articleNumber.set(note.slug, `#${String(i + 1).padStart(2, '0')}`);
   });
-}
 ---
 
 <BaseLayout
